@@ -36,3 +36,7 @@ npm start -- --no-sandbox
 ## Assignment Extra Features
 - Deepgram connection status displayed
 - Groq usage displayed
+
+## Security Note
+API keys are hardcoded in `src/config.js` as required by the assignment brief. 
+In production, keys should be stored in environment variables.
