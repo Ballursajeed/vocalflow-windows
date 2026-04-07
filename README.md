@@ -32,6 +32,7 @@ npm start -- --no-sandbox
 - Release SPACE or click again to stop
 - Transcript is automatically copied to clipboard
 - Paste anywhere with Ctrl+V
+- Replace YOUR_DEEPGRAM_API_KEY_HERE with your actual key in src/config.js
 
 ## Assignment Extra Features
 - Deepgram connection status displayed
